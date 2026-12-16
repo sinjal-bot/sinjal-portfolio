@@ -232,8 +232,8 @@ function App() {
           <h2>Learning through <span>building.</span></h2>
 
         <div className="experience-card">
-         <span className="project-type">DEC 2026 — MAR 2027</span>
-          <h3>Software Development Intern</h3>
+        <span className="project-type">DEC 2026 — PRESENT</span>
+         <h3>Software Development Intern</h3>
           <p><strong>Pursuit Future Technologies Pvt. Ltd.</strong></p>
           <p>Hyderabad, India · On-site</p>
         </div>
