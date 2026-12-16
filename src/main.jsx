@@ -229,20 +229,13 @@ function App() {
       {/* EXPERIENCE */}
       <section className="section experience-section" id="experience">
         <div className="section-label">04 / EXPERIENCE</div>
-        <h2>Learning through <span>building.</span></h2>
+          <h2>Learning through <span>building.</span></h2>
 
         <div className="experience-card">
-          <span className="project-type">DEC 2026 — MAR 2027</span>
+         <span className="project-type">DEC 2026 — MAR 2027</span>
           <h3>Software Development Intern</h3>
-          <p>
-            <strong>Pursuit Future Technologies Pvt. Ltd.</strong>
-          </p>
+          <p><strong>Pursuit Future Technologies Pvt. Ltd.</strong></p>
           <p>Hyderabad, India · On-site</p>
-
-          <div className="tech-list">
-            <span>3 Months</span>
-            <span>₹15,000 / Month</span>
-          </div>
         </div>
       </section>
 
